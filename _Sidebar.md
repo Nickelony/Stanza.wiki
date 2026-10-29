@@ -29,6 +29,8 @@
 - [ZA0007 - Separate the import section](ZA0007-Separate-the-import-section)
 - [ZA0008 - Separate the import directive groups](ZA0008-Separate-the-import-directive-groups)
 - [ZA0009 - Separate a file-scoped namespace declaration from its first member](ZA0009-Separate-a-file-scoped-namespace-declaration-from-its-first-member)
+- [ZA0052 - Gather a run of loose statements](ZA0052-Gather-a-run-of-loose-statements)
+- [ZA0053 - Separate a commented sibling](ZA0053-Separate-a-commented-sibling)
 
 *Blank lines inside delimited lists*
 - [ZA0010 - Separate multi-line accessors](ZA0010-Separate-multi-line-accessors)
@@ -131,6 +133,7 @@
 - [stanza_markup_profile](stanza_markup_profile)
 - [stanza_markup_scope](stanza_markup_scope)
 - [stanza_max_line_length](stanza_max_line_length)
+- [stanza_max_loose_statements](stanza_max_loose_statements)
 - [stanza_multiline_body_trigger](stanza_multiline_body_trigger)
 - [stanza_named_argument_case](stanza_named_argument_case)
 - [stanza_named_argument_count](stanza_named_argument_count)
